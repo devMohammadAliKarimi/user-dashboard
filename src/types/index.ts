@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import type { IUser } from "./user";
 
 export interface ILayoutContainerProps {
     children: ReactNode
@@ -21,4 +22,11 @@ export interface IAddUserModalProps {
     open: boolean;
     lastId: number;
     onClose: () => void;
+}
+
+export interface IEditUserModalProps {
+    open: boolean;
+    onClose: () => void;
+    user: IUser;
+    onSave: (data: Partial<IUser>) => void;
 }
