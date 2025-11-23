@@ -55,7 +55,7 @@ Follow these exact steps to run the project:
 
 ### 1️⃣ Clone the repository
 ```sh
-git clone <your-repository-url>
+git clone <https://github.com/devMohammadAliKarimi/user-dashboard.git>
 cd user-dashboard
 
 ### 🔹 Install dependencies
